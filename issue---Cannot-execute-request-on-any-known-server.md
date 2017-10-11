@@ -13,3 +13,9 @@ com.netflix.discovery.shared.transport.TransportException: Cannot execute reques
 	at com.netflix.discovery.DiscoveryClient.<init>(DiscoveryClient.java:444) [eureka-client-1.4.10.jar:1.4.10]
 	at com.netflix.discovery.DiscoveryClient.<init>(DiscoveryClient.java:304) [eureka-client-1.4.10.jar:1.4.10]
 ```
+
+Solution:
+```
+The root cause is: there is no server where the client can register on. 
+After making a server, this issue is gone.
+```
