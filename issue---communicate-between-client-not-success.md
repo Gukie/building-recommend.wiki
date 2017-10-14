@@ -25,3 +25,9 @@ java.util.concurrent.TimeoutException: null
 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:617) ~[na:1.8.0_66]
 	at java.lang.Thread.run(Thread.java:745) [na:1.8.0_66]
 ```
+
+```
+2017-10-14 10:08:39.530 ERROR 2096 --- [o-auto-1-exec-8] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed; nested exception is com.netflix.hystrix.exception.HystrixRuntimeException: addBuilding failed and no fallback available.] with root cause
+
+feign.FeignException: status 505 reading DataServiceClient#addBuilding(String); content:
+```
