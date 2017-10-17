@@ -31,3 +31,18 @@ java.util.concurrent.TimeoutException: null
 
 feign.FeignException: status 505 reading DataServiceClient#addBuilding(String); content:
 ```
+
+It seems the content-passed for json should be like following:
+receiver:
+```
+@RequestMapping(value = "/store", method = RequestMethod.POST)
+	public String store(@RequestBody BuildingDTO buildingDTO) {
+		dataService.add(buildingDTO);
+		return BaseResult.SUCCESS;
+	}
+```
+FeignClient:
+```
+@RequestMapping(value = "/store", method = RequestMethod.POST,consumes={MediaType.APPLICATION_JSON_VALUE})
+	String addBuilding(String buildingJsonStr);
+```
