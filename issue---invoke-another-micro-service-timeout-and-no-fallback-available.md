@@ -8,3 +8,5 @@ Exception in thread "Thread-6" com.netflix.hystrix.exception.HystrixRuntimeExcep
 	at rx.internal.operators.OperatorDoOnEach$1.onError(OperatorDoOnEach.java:71)
 	at rx.internal.operators.OperatorDoOnEach$1.onError(OperatorDoOnEach.java:71)
 ```
+
+It seems exception happens in other micro-service. After solving the exception, this issue is gone.
