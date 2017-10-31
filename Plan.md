@@ -1,9 +1,12 @@
 ## Value
-Value of this App: crawl data from Internet, analyze and then give a valuable recommendation for subscribers.
+- Value of this App: crawl data from Internet, analyze and then give a valuable recommendation for subscribers.
+- invision: It should be a in Big Data work way, including crawling, filtering, analyzing, reporting...
 
+## HOW
 - 1. crawl enough data 
 - 2. avoid store duplicate data
 - 3. how to retrieve the changed & valuable data, and recommend to subscribers?
+
 
 ## Version 1
 - 1. crawl data (done with 2 source)
