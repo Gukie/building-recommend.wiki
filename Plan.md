@@ -1,6 +1,7 @@
-## Value
-- Value of this App: crawl data from Internet, analyze and then give a valuable recommendation for subscribers.
-- invision: It should be a in Big Data work way, including crawling, filtering, analyzing, reporting...
+## Value & Vision
+- Value of this App: crawl data from Internet, analyze and then give a valuable recommendation for subscribers, which should be a auto-recommendation system
+
+- vision: It should be a in Big Data work way, including crawling, filtering, analyzing, reporting...
 
 ## HOW
 - 1. crawl enough data 
