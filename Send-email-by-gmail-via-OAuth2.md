@@ -63,8 +63,8 @@ public class MyOAuth2Authenticator {
 
 		public OAuth2Provider() {
 			super("Google OAuth2 Provider", 1.0, "Provides the XOAUTH2 SASL Mechanism");
-			String yourFactoryClass= "xxxxx"; // this should be your OAuth2SaslClientFactory.
-			put("SaslClientFactory.XOAUTH2",yourFactoryClass);
+			**String yourFactoryClass= "xxxxx"; // this should be your OAuth2SaslClientFactory.**
+			**put("SaslClientFactory.XOAUTH2",yourFactoryClass);**
 		}
 	}
 ```
@@ -76,8 +76,8 @@ public class MyOAuth2Authenticator {
 
 		final URLName unusedUrlName = null;
 		SMTPTransport transport = new SMTPTransport(session, unusedUrlName);
-		// If the password is non-null, SMTP tries to do AUTH LOGIN.
-		final String emptyPassword = ""; // do not change this, keept it
+		**// If the password is non-null, SMTP tries to do AUTH LOGIN.**
+		**final String emptyPassword = ""; // do not change this, keep it**
 		transport.connect(host, port, userEmail, emptyPassword);
 
 		return transport;
