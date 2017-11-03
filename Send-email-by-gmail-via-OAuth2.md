@@ -42,7 +42,7 @@ python oauth2.py --generate_oauth2_token --client_id={your_client_id} --client_s
 refer: 
 - https://github.com/google/gmail-oauth2-tools/wiki/OAuth2DotPyRunThrough
 
-### Some stupid mistakes when coding
+### Second, share with you some stupid mistakes when coding
 After configure the correct access token, Exception still happens:
 ```
 Following issue happens:
