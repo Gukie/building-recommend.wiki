@@ -11,5 +11,6 @@ CURRENT:
 
 ---
 TODO:
-- avoid insert duplicated data into DB.
+- avoid insert duplicated data into DB. - DONE
 - make some rule to recommend.
+  send email with attachment(Excel)
