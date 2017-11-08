@@ -2,7 +2,11 @@
 
 Architecture: JSoup+MySQL+Spring micro services
 
-- crawl data from websites
-- store them into DB
-- generate excel report
-- send email to recipient.
+- crawl data from websites (JSoup)
+- store them into DB (MySQL)
+- generate excel report (Apache POI)
+- send email to recipient.(Gmail OAuth2)
+
+## version 2
+
+Change architecture to: Hadoop+Hbase+Kafka+ELK
