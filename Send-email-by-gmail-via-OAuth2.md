@@ -34,7 +34,7 @@ This will use an access token, which is recommended by Google.
 ### First, generate access token.
 - Create a google clientID on [Google APIs Console](https://code.google.com/apis/console)
 - Download [oauth2.py](https://raw.githubusercontent.com/google/gmail-oauth2-tools/master/python/oauth2.py) file
-- Download python 2.4.x, and install locally
+- Download python 2.x, and install locally(I use 2.7.14)
 - Execute following python command:
 ```
 python oauth2.py --generate_oauth2_token --client_id={your_client_id} --client_secret={your_client_secret}
