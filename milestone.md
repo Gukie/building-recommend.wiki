@@ -9,4 +9,4 @@ Architecture: JSoup+MySQL+Spring micro services
 
 ## version 2
 
-Change architecture to: Hadoop+Hbase+Kafka+ELK
+Change architecture to: Hadoop+Hbase+Redis+Kafka+ELK
