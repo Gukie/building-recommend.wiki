@@ -12,4 +12,4 @@ Architecture: JSoup+MySQL+Spring micro services
 Change architecture to: Hadoop+Hbase+Redis+Kafka+ELK
 - HBase (Store Data)
 - ELK (Query)
-- Redis (cache?)
+- Redis (store ES index)
