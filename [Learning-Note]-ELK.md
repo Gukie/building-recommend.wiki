@@ -11,10 +11,13 @@ Each index in Elasticsearch is divided into shards and each shard can have multi
 refer: https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-replication.html
 
 ## Self-Define Schema(Mapping)
-Conceptually, an Elasticsearch server contains zero or more indexes. An index is a container for zero or more types, which in turn has zero or more documents. To put it another way: a document has an identifier, belongs to a type, which belongs to an index. The figure below shows the documents A, B, X and Y of the type my_type, inside the index my_index.
+Conceptually, 
+- an Elasticsearch server contains zero or more indexes. 
+- An index is a container for zero or more types, which in turn has zero or more documents. 
+- To put it another way: a document has an identifier, belongs to a type, which belongs to an index. 
+- The figure below shows the documents A, B, X and Y of the type my_type, inside the index my_index.
 
 ![](https://www.elastic.co/assets/bltf30eccd262213fec/index-type-docs.png)
-Indexes, types and documents
 
 
 refer: https://www.elastic.co/blog/found-elasticsearch-mapping-introduction#what-does-a-mapping-look-like
