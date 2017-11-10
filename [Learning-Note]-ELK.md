@@ -17,4 +17,4 @@ Conceptually, an Elasticsearch server contains zero or more indexes. An index is
 Indexes, types and documents
 
 
-refer: https://www.elastic.co/blog/found-elasticsearch-mapping-introduction
+refer: https://www.elastic.co/blog/found-elasticsearch-mapping-introduction#what-does-a-mapping-look-like
