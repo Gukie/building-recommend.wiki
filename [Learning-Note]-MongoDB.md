@@ -38,3 +38,10 @@ mongodb://localhost:27017
 
 ***
 MongoDB Compass - UI display
+
+
+***
+
+Spring boot integrate with MongoDB
+
+refer: https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-data-mongodb
