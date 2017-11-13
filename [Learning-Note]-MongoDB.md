@@ -49,3 +49,4 @@ Spring boot integrate with MongoDB
 refer: 
 - https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples/spring-boot-sample-data-mongodb
 - https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-nosql.html
+- https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#boot-features-mongodb
