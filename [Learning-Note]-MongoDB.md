@@ -13,6 +13,8 @@ mongos for “MongoDB Shard,” is a routing service for MongoDB shard configura
 start mongodb:
 	mongod --config /etc/mongod.conf
 	
+config file can be referred from:
+https://github.com/mongodb/mongo/blob/master/rpm/mongod.conf
 	
 ***
 
