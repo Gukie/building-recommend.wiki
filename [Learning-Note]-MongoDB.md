@@ -51,3 +51,34 @@ refer:
 - https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-nosql.html
 - https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#boot-features-mongodb
 - https://docs.spring.io/spring-data/data-document/docs/current/reference/html (Spring MongoDB doc)
+
+
+### @Id is not neccassary
+Mongo requires that you have an '_id' field for all documents. If you don't provide one the driver will assign a ObjectId with a generated value. When using the MongoMappingConverter there are certain rules that govern how properties from the Java class is mapped to this '_id' field.
+
+Usually, we add @Id in the Document POJO like following:
+```
+public class BaseDO {
+
+	@Id
+	private String id;
+	private Date gmtCreated;
+	private Date gmtModified;
+```
+
+The id property will be regarded as the "_id" field in MongoDB Doucument:
+```
+_id:"BD15106266516932"
+_class:"org.data.model.db.BuildingDO"
+name:"junit test"
+plate:"no"
+location:"yuhang"
+```
+if not defined @Id, following rule will be obtained:
+>
+The following outlines what property will be mapped to the '_id' document field:
+- A property or field annotated with @Id (org.springframework.data.annotation.Id) will be mapped to the '_id' field.
+- A property or field without an annotation but named id will be mapped to the '_id' field.
+
+refer: https://docs.spring.io/spring-data/data-document/docs/current/reference/html/#d0e1468
+
