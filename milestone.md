@@ -9,6 +9,7 @@ Architecture: JSoup+MySQL+Spring micro services
 
 ## version 2
 
+This version is mainly to learn Big Data tech.
 Change architecture to: MongoDB+Redis+ELK
 - MongoDB (Store original Data)
 - ELK (Index )
