@@ -84,4 +84,5 @@ refer: https://docs.spring.io/spring-data/data-document/docs/current/reference/h
 
 ### Aggregation
 
-https://docs.spring.io/spring-data/mongodb/docs/current/reference/html/#mongo.query.fluent-template-api
+- https://docs.spring.io/spring-data/mongodb/docs/current/reference/html/#mongo.query.fluent-template-api
+- https://docs.mongodb.com/manual/reference/operator/aggregation/group/
