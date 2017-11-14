@@ -9,7 +9,12 @@ Architecture: JSoup+MySQL+Spring micro services
 
 ## version 2
 
-Change architecture to: Hadoop+Hbase+Redis+Kafka+ELK
-- HBase (Store Data)
-- ELK (Query)
+Change architecture to: MongoDB+Redis+ELK
+- MongoDB (Store original Data)
+- ELK (Index )
 - Redis (store ES index)
+
+The whole process might be like following:
+- crawl origial data into mongodb
+- build aggregated data from MongoDB, and index them to ES
+- store the ES to Redis for speeding up searching.
