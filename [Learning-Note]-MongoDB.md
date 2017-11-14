@@ -82,3 +82,6 @@ The following outlines what property will be mapped to the '_id' document field:
 
 refer: https://docs.spring.io/spring-data/data-document/docs/current/reference/html/#d0e1468
 
+### Aggregation
+
+https://docs.spring.io/spring-data/mongodb/docs/current/reference/html/#mongo.query.fluent-template-api
