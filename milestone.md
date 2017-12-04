@@ -19,3 +19,4 @@ The whole process might be like following:
 - crawl origial data into mongodb
 - build aggregated data from MongoDB, and index them to ES
 - store the ES index to Redis for speeding up searching.
+- store the already existing data into Redis, rather than in Memory
