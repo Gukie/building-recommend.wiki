@@ -18,4 +18,4 @@ Change architecture to: MongoDB+Redis+ELK
 The whole process might be like following:
 - crawl origial data into mongodb
 - build aggregated data from MongoDB, and index them to ES
-- store the ES to Redis for speeding up searching.
+- store the ES index to Redis for speeding up searching.
