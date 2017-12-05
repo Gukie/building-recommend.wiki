@@ -86,3 +86,7 @@ refer: https://docs.spring.io/spring-data/data-document/docs/current/reference/h
 
 - https://docs.spring.io/spring-data/mongodb/docs/current/reference/html/#mongo.query.fluent-template-api
 - https://docs.mongodb.com/manual/reference/operator/aggregation/group/
+
+***
+### Operators
+- $project is like the *SELECT* in SQL
