@@ -20,3 +20,8 @@ The whole process might be like following:
 - build aggregated data from MongoDB, and index them to ES
 - store the ES index to Redis for speeding up searching.
 - store the already existing data into Redis, rather than in Memory
+
+### 1. Design:
+ELK will have 2 collection:
+- collection1: the aggregate building data for avg-price in each plate.
+- collection2: original mongoDB data.
