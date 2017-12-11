@@ -20,4 +20,6 @@ Conceptually,
 ![](https://www.elastic.co/assets/bltf30eccd262213fec/index-type-docs.png)
 
 
-refer: https://www.elastic.co/blog/found-elasticsearch-mapping-introduction#what-does-a-mapping-look-like
+refer: 
+- https://www.elastic.co/blog/found-elasticsearch-mapping-introduction#what-does-a-mapping-look-like
+- https://www.elastic.co/guide/en/elasticsearch/reference/current/mapping.html
