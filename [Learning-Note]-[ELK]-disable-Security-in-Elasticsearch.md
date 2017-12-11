@@ -12,3 +12,6 @@ login is disabled because your license has expired. please extend your license o
 xpack.security.enabled: false
 ```
 - restart elasticseach.
+
+## refer:
+- https://www.elastic.co/guide/en/x-pack/current/installing-xpack.html
