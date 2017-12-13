@@ -24,4 +24,5 @@ The whole process might be like following:
 ### 1. Design:
 ELK will have 2 collection:
 - collection1: the aggregate building data for avg-price in each plate.
-- collection2: original mongoDB data.
+- collection2: trimmed data from mongoDB (maybe the whole data )
+- collection3: flagged data from mongoDB.
