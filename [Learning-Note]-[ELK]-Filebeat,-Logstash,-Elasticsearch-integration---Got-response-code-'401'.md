@@ -1,4 +1,7 @@
-- refer: https://www.elastic.co/guide/en/logstash/current/advanced-pipeline.html#configuring-grok-filter
+- refer: 
+1. https://www.elastic.co/guide/en/logstash/current/advanced-pipeline.html#configuring-grok-filter
+2. https://elasticsearch.cn/question/2345
+
 - outline
 > integrate FileBeat, logstash with Elasticsearch.
 
