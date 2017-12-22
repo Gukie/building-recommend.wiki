@@ -1,8 +1,11 @@
 
 - refer: https://www.elastic.co/guide/en/logstash/current/advanced-pipeline.html#configuring-grok-filter
 
-- outline
->Filebeat collect log, and then output to Logstash
+## outline
+- Filebeat collect log, and then output to Logstash
+- A Logstash pipeline has two required elements, input and output, and one optional element, filter. The input plugins consume data from a source, the filter plugins modify the data as you specify, and the output plugins write the data to a destination
+
+![](https://www.elastic.co/guide/en/logstash/current/static/images/basic_logstash_pipeline.png)
 
 ## Tips about the configuration
 
